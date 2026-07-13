@@ -17,17 +17,20 @@ I began as a marine and environmental data scientist (MSc ISATEC, Universität B
 
 ## Certifications
 
-- IBM AI Engineering Professional Certificate — incl. CNN-ViT capstone, 98–99% accuracy on Sentinel-2 satellite imagery
-- IBM RAG and Agentic AI Professional Certificate
-- IBM Generative AI Engineering Professional Certificate
-- IBM Data Science Professional Certificate
-- Microsoft AI & ML Engineering (in progress) · AWS Machine Learning Engineer Associate (planned)
+- IBM RAG and Agentic AI Professional Certificate (2026)
+- IBM AI Engineering Professional Certificate (2026) — incl. CNN-ViT capstone, 98–99% accuracy on Sentinel-2 satellite imagery
+- Microsoft AI & ML Engineering Professional Certificate (2026)
+- MLOps | Machine Learning Operations Specialization — Duke University (2026)
+- IBM Generative AI Engineering Professional Certificate (2026)
+- Machine Learning Specialization — Stanford Online (2025)
+- Google AI Professional Certificate (2026) · IBM Data Science Professional Certificate (2026)
+- Next: AWS Machine Learning Engineer Associate (MLA-C01)
 
 ## Stack
 
 **ML/AI:** Python · PyTorch · TensorFlow · scikit-learn · LangChain · LangGraph · CrewAI · AG2 · BeeAI · MCP
 **Platforms:** IBM watsonx.ai · Chroma · Gradio · Git · Linux
-**Foundations:** GIS & remote sensing (NASA ARSET) · statistical modeling · peer-reviewed research (3 publications)
+**Foundations:** MLOps & model deployment · GIS & remote sensing (NASA ARSET) · statistical modeling · R · peer-reviewed research (3 publications)
 
 ## Connect
 
