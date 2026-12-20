@@ -10,7 +10,7 @@ I build validated, tested AI/ML systems for water, climate and environmental que
 
 | Repository | Focus | Highlights |
 | --- | --- | --- |
-| [Coastal-Water-Quality-Prediction-via-Multi-Output-Machine-Learning](https://github.com/pumpuni07/Coastal-Water-Quality-Prediction-via-Multi-Output-Machine-Learning) | Water quality & coastal ML | ML pipeline predicting dissolved inorganic nitrogen (DIN) in coastal waters — feature engineering on environmental drivers, ensemble models reaching R² > 0.96 |
+| [Coastal-Water-Quality-Prediction-via-Multi-Output-Machine-Learning](https://github.com/pumpuni07/Coastal-Water-Quality-Prediction-via-Multi-Output-Machine-Learning) | Water quality & coastal ML | ML pipeline predicting dissolved inorganic nitrogen (DIN) in coastal waters — feature engineering on environmental drivers, ensemble models reaching R² > 0.96 (on a synthetic, physics-informed dataset; real-data validation pending) |
 | [AI-Capstone-Agricultural-Land-Classification](https://github.com/pumpuni07/AI-Capstone-Agricultural-Land-Classification) | Earth observation & climate | Satellite land classification (agricultural vs. non-agricultural) with CNNs and CNN–Vision Transformer hybrids in Keras and PyTorch, 98–99% accuracy on Sentinel-2 imagery |
 | [ibm-agentic-ai-labs](https://github.com/pumpuni07/ibm-agentic-ai-labs) | AI agents & Model Context Protocol | 7 projects, 73 verified tests — LangChain, LangGraph, CrewAI, AG2, BeeAI, real end-to-end MCP protocol integration tests |
 | [ibm-multimodal-agentic-mcp-labs](https://github.com/pumpuni07/ibm-multimodal-agentic-mcp-labs) | Multimodal + agentic MCP applications | LLM data-structuring pipeline with JSON auto-repair; full MCP stack: FastMCP server, protocol client, Gradio ReAct host |
